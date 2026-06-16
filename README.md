@@ -21,3 +21,6 @@ chmod +x setup_project.sh
 -Updates thresholds using sed
 -Checks Python3 installation
 -Handles Ctrl + C and creates a backup archive
+
+## Video explanation
+Here is the link to a brief explanation of how the script works: https://drive.google.com/file/d/1kZcRDB5gRn-PhItbAGSsgtrMJvqhcS7a/view?usp=sharing
